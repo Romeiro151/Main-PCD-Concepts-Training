@@ -1,4 +1,4 @@
-package CountdownLatch.TextSearching;
+package HighLevelCoordinationStructures.TextSearching;
 
 import java.util.concurrent.BrokenBarrierException;
 import java.util.concurrent.CountDownLatch;

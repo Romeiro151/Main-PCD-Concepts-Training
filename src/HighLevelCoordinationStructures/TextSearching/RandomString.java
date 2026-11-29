@@ -1,4 +1,4 @@
-package CountdownLatch.TextSearching;
+package HighLevelCoordinationStructures.TextSearching;
 
 import java.security.SecureRandom;
 import java.util.Locale;

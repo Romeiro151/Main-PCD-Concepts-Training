@@ -1,8 +1,7 @@
-package CountdownLatch.TextSearching;
+package HighLevelCoordinationStructures.TextSearching;
 
 import java.util.concurrent.BrokenBarrierException;
 import java.util.concurrent.CountDownLatch;
-import java.util.concurrent.CyclicBarrier;
 
 public class MainLatch {
 	static final int NUM_DOCUMENTS_TO_BE_SEARCHED=1000000;
